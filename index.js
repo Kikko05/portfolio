@@ -40,7 +40,9 @@
     stop(); angle = v; show();
   });
   document.getElementById('learn').addEventListener('click', function () {
-    document.getElementById('station-numbers').scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' });
+    const next = document.getElementById('station-numbers').closest('section');
+    next.style.scrollMarginTop = '-1px';
+    next.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' });
   });
   show();
   if (!calm) play();
