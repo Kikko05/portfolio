@@ -41,7 +41,7 @@
   });
   document.getElementById('learn').addEventListener('click', function () {
     const next = document.getElementById('station-numbers').closest('section');
-    next.style.scrollMarginTop = '-1px';
+    next.style.scrollMarginTop = 16 - parseFloat(getComputedStyle(next).paddingTop) + 'px';
     next.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' });
   });
   show();
