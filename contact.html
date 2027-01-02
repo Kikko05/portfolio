@@ -17,12 +17,13 @@ a{color:#0B5F86}a:hover{color:#0A3A54}
 input[type=range]{accent-color:#0B5F86}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #1B6B50;outline-offset:3px}
 .bar a:focus-visible,footer a:focus-visible{outline-color:#FFFFFF}
+.bar nav{gap:0 24px}@media (max-width:512px){.bar nav{gap:0 12px}}
 .bar nav a:hover{border-bottom-color:#FFFFFF !important}
 .roof{-webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent),linear-gradient(transparent,#000 5%,#000 92%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent),linear-gradient(transparent,#000 5%,#000 92%,transparent);mask-composite:intersect}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:52px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:64px}
 .arr{position:absolute;left:0;top:0;width:100%;aspect-ratio:1050/595;display:flex;align-items:center;justify-content:flex-end;pointer-events:none}
-.arr svg{flex:none;margin-right:-39px}
-@media (max-width:760px){.steps{grid-template-columns:minmax(0,1fr);gap:12px}.arr{position:static;aspect-ratio:auto;justify-content:center;padding-top:14px}.arr svg{margin:4px 0;transform:rotate(90deg)}}
+.arr svg{flex:none;margin-right:-48px}
+@media (max-width:768px){.steps{grid-template-columns:minmax(0,1fr);gap:12px}.arr{position:static;aspect-ratio:auto;justify-content:center;padding-top:16px}.arr svg{margin:4px 0;transform:rotate(90deg)}}
 .cta:hover{background:#0A3A54 !important}
 body>div{min-height:100vh;display:flex;flex-direction:column}main{flex:1}
 </style>
@@ -31,37 +32,37 @@ body>div{min-height:100vh;display:flex;flex-direction:column}main{flex:1}
 <div style="font-family: 'Albert Sans', 'Segoe UI', sans-serif; color: #0A3A54; background: #FFFFFF; font-size: 18px; line-height: 1.55; font-weight: 500">
 
 <header>
-<div class="bar" style="background: #0A3A54; padding: 10px 32px; box-sizing: border-box">
-<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 32px">
-<a href="index.html" style="color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 20px; padding: 10px 0">Georgii Evseev</a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 0 clamp(14px, 2vw, 28px); font-weight: 600">
-<a href="index.html" style="color: #FFFFFF; padding: 13px 0 10px; text-decoration: none; border-bottom: 3px solid transparent">Projects</a>
-<a href="experience.html" style="color: #FFFFFF; padding: 13px 0 10px; text-decoration: none; border-bottom: 3px solid transparent">Experience</a>
-<a href="about.html" style="color: #FFFFFF; padding: 13px 0 10px; text-decoration: none; border-bottom: 3px solid transparent">About</a>
-<a href="contact.html" aria-current="page" style="color: #FFFFFF; padding: 13px 0 10px; text-decoration: none; border-bottom: 3px solid #9BD8C0">Contact</a>
+<div class="bar" style="background: #0A3A54; padding: 8px 32px; box-sizing: border-box">
+<div style="max-width: 1248px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 32px">
+<a href="index.html" style="color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 20px; padding: 8px 0">Georgii Evseev</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; font-weight: 600">
+<a href="index.html" style="color: #FFFFFF; padding: 12px 0 8px; text-decoration: none; border-bottom: 4px solid transparent">Projects</a>
+<a href="experience.html" style="color: #FFFFFF; padding: 12px 0 8px; text-decoration: none; border-bottom: 4px solid transparent">Experience</a>
+<a href="about.html" style="color: #FFFFFF; padding: 12px 0 8px; text-decoration: none; border-bottom: 4px solid transparent">About</a>
+<a href="contact.html" aria-current="page" style="color: #FFFFFF; padding: 12px 0 8px; text-decoration: none; border-bottom: 4px solid #9BD8C0">Contact</a>
 </nav>
 </div>
 </div>
 <div style="background: #EAF4F8; padding: 48px 32px 48px; box-sizing: border-box">
-<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="max-width: 1248px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
 <h1 style="margin: 0; font-family: 'Albert Sans', 'Segoe UI', sans-serif; font-size: clamp(32px, 3.2vw, 44px); line-height: 1.12; font-weight: 700; letter-spacing: -0.02em">Contact me</h1>
 </div>
 </div>
 </header>
 
 <main>
-<section style="padding: 72px 32px; box-sizing: border-box">
-<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 32px 56px">
-<div style="display: flex; flex-direction: column; gap: 12px; min-width: 0">
+<section style="padding: 64px 32px; box-sizing: border-box">
+<div style="max-width: 1248px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(384px, 100%), 1fr)); gap: 32px 64px">
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0">
 <h2 style="margin: 0; font-family: 'Albert Sans', 'Segoe UI', sans-serif; font-size: 28px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">Call or email me</h2>
-<p style="margin: 0; font-size: 18px; max-width: 28em">I'm happy to talk about a job, a contract or a part you need designed.</p>
+<p style="margin: 0; font-size: 18px; max-width: 512px">I'm happy to talk about a job, a contract or a part you need designed.</p>
 </div>
-<div style="min-height: clamp(204px, calc(185px + 4.8vw), 254px)">
-<div style="background: #EAF4F8; border-radius: 12px; padding: 22px 32px 22px 26px; box-sizing: border-box; width: fit-content; margin-left: auto; min-width: min(100%, max(330px, (760px - 100vw) * 999)); max-width: 100%; display: flex; flex-direction: column; gap: 6px">
-<div style="display: flex; align-items: center; gap: 16px"><span aria-hidden="true" style="flex: none; width: 28px; font-size: 23px; line-height: 1; display: flex; justify-content: center">📞</span><a href="tel:+14374365037" aria-label="Phone: +1 437 436 5037" style="font-size: 20px; line-height: 1.3; font-weight: 700; font-family: 'Albert Sans', 'Segoe UI', sans-serif; overflow-wrap: anywhere; padding: 6px 0; min-width: 0">+1 437 436 5037</a></div>
-<div style="display: flex; align-items: center; gap: 16px"><span aria-hidden="true" style="flex: none; width: 28px; font-size: 23px; line-height: 1; display: flex; justify-content: center">✉️</span><a href="mailto:ggevseew@gmail.com" aria-label="Email: ggevseew@gmail.com" style="font-size: 20px; line-height: 1.3; font-weight: 700; font-family: 'Albert Sans', 'Segoe UI', sans-serif; overflow-wrap: anywhere; padding: 6px 0; min-width: 0">ggevseew@gmail.com</a></div>
-<div style="display: flex; align-items: center; gap: 16px"><span aria-hidden="true" style="flex: none; width: 28px; font-size: 23px; line-height: 1; display: flex; justify-content: center"><svg data-source="Font Awesome Free, CC BY 4.0" width="23" height="26" viewBox="0 0 448 512" fill="#0A66C2" style="display: block"><path d="M416 32L31.9 32C14.3 32 0 46.5 0 64.3L0 447.7C0 465.5 14.3 480 31.9 480L416 480c17.6 0 32-14.5 32-32.3l0-383.4C448 46.5 433.6 32 416 32zM135.4 416l-66.4 0 0-213.8 66.5 0 0 213.8-.1 0zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77zM384.3 416l-66.4 0 0-104c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9l0 105.8-66.4 0 0-213.8 63.7 0 0 29.2 .9 0c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9l0 117.2z"></path></svg></span><a href="https://www.linkedin.com/in/georgii-evseev-366b882a8" aria-label="LinkedIn: georgii-evseev" style="font-size: 20px; line-height: 1.3; font-weight: 700; font-family: 'Albert Sans', 'Segoe UI', sans-serif; overflow-wrap: anywhere; padding: 6px 0; min-width: 0">georgii-evseev</a></div>
+<div style="min-height: 256px">
+<div style="background: #EAF4F8; border-radius: 12px; padding: 24px 32px; box-sizing: border-box; width: fit-content; margin-left: auto; min-width: min(100%, max(384px, (768px - 100vw) * 999)); max-width: 100%; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: center; gap: 16px"><span aria-hidden="true" style="flex: none; width: 32px; font-size: 24px; line-height: 1; display: flex; justify-content: center">📞</span><a href="tel:+14374365037" aria-label="Phone: +1 437 436 5037" style="font-size: 20px; line-height: 1.3; font-weight: 700; font-family: 'Albert Sans', 'Segoe UI', sans-serif; overflow-wrap: anywhere; padding: 4px 0; min-width: 0">+1 437 436 5037</a></div>
+<div style="display: flex; align-items: center; gap: 16px"><span aria-hidden="true" style="flex: none; width: 32px; font-size: 24px; line-height: 1; display: flex; justify-content: center">✉️</span><a href="mailto:ggevseew@gmail.com" aria-label="Email: ggevseew@gmail.com" style="font-size: 20px; line-height: 1.3; font-weight: 700; font-family: 'Albert Sans', 'Segoe UI', sans-serif; overflow-wrap: anywhere; padding: 4px 0; min-width: 0">ggevseew@gmail.com</a></div>
+<div style="display: flex; align-items: center; gap: 16px"><span aria-hidden="true" style="flex: none; width: 32px; font-size: 24px; line-height: 1; display: flex; justify-content: center"><svg data-source="Font Awesome Free, CC BY 4.0" width="24" height="24" viewBox="0 0 448 512" fill="#0A66C2" style="display: block"><path d="M416 32L31.9 32C14.3 32 0 46.5 0 64.3L0 447.7C0 465.5 14.3 480 31.9 480L416 480c17.6 0 32-14.5 32-32.3l0-383.4C448 46.5 433.6 32 416 32zM135.4 416l-66.4 0 0-213.8 66.5 0 0 213.8-.1 0zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77zM384.3 416l-66.4 0 0-104c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9l0 105.8-66.4 0 0-213.8 63.7 0 0 29.2 .9 0c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9l0 117.2z"></path></svg></span><a href="https://www.linkedin.com/in/georgii-evseev-366b882a8" aria-label="LinkedIn: georgii-evseev" style="font-size: 20px; line-height: 1.3; font-weight: 700; font-family: 'Albert Sans', 'Segoe UI', sans-serif; overflow-wrap: anywhere; padding: 4px 0; min-width: 0">georgii-evseev</a></div>
 </div>
 </div>
 </div>
@@ -69,12 +70,12 @@ body>div{min-height:100vh;display:flex;flex-direction:column}main{flex:1}
 </section>
 </main>
 
-<footer style="background: #0A3A54; color: #FFFFFF; padding: 40px 32px; box-sizing: border-box">
-<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 40px">
+<footer style="background: #0A3A54; color: #FFFFFF; padding: 48px 32px; box-sizing: border-box">
+<div style="max-width: 1248px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 32px">
 <span style="font-family: 'Albert Sans', 'Segoe UI', sans-serif; font-size: 22px; line-height: 1.2; font-weight: 700">Have a part or machine to design?</span>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; font-weight: 600">
-<a href="mailto:ggevseew@gmail.com" style="color: #FFFFFF; text-decoration: underline; text-underline-offset: 4px; padding: 10px 0; overflow-wrap: anywhere">ggevseew@gmail.com</a>
-<a href="tel:+14374365037" style="color: #FFFFFF; text-decoration: underline; text-underline-offset: 4px; padding: 10px 0; overflow-wrap: anywhere">+1 437 436 5037</a>
+<a href="mailto:ggevseew@gmail.com" style="color: #FFFFFF; text-decoration: underline; text-underline-offset: 4px; padding: 8px 0; overflow-wrap: anywhere">ggevseew@gmail.com</a>
+<a href="tel:+14374365037" style="color: #FFFFFF; text-decoration: underline; text-underline-offset: 4px; padding: 8px 0; overflow-wrap: anywhere">+1 437 436 5037</a>
 </div>
 </div>
 </footer>

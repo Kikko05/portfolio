@@ -17,12 +17,13 @@ a{color:#0B5F86}a:hover{color:#0A3A54}
 input[type=range]{accent-color:#0B5F86}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #1B6B50;outline-offset:3px}
 .bar a:focus-visible,footer a:focus-visible{outline-color:#FFFFFF}
+.bar nav{gap:0 24px}@media (max-width:512px){.bar nav{gap:0 12px}}
 .bar nav a:hover{border-bottom-color:#FFFFFF !important}
 .roof{-webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent),linear-gradient(transparent,#000 5%,#000 92%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent),linear-gradient(transparent,#000 5%,#000 92%,transparent);mask-composite:intersect}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:52px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:64px}
 .arr{position:absolute;left:0;top:0;width:100%;aspect-ratio:1050/595;display:flex;align-items:center;justify-content:flex-end;pointer-events:none}
-.arr svg{flex:none;margin-right:-39px}
-@media (max-width:760px){.steps{grid-template-columns:minmax(0,1fr);gap:12px}.arr{position:static;aspect-ratio:auto;justify-content:center;padding-top:14px}.arr svg{margin:4px 0;transform:rotate(90deg)}}
+.arr svg{flex:none;margin-right:-48px}
+@media (max-width:768px){.steps{grid-template-columns:minmax(0,1fr);gap:12px}.arr{position:static;aspect-ratio:auto;justify-content:center;padding-top:16px}.arr svg{margin:4px 0;transform:rotate(90deg)}}
 .cta:hover{background:#0A3A54 !important}
 
 </style>
@@ -31,69 +32,69 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,[
 <div style="font-family: 'Albert Sans', 'Segoe UI', sans-serif; color: #0A3A54; background: #FFFFFF; font-size: 18px; line-height: 1.55; font-weight: 500">
 
 <header>
-<div class="bar" style="background: #0A3A54; padding: 10px 32px; box-sizing: border-box">
-<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 32px">
-<a href="index.html" style="color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 20px; padding: 10px 0">Georgii Evseev</a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 0 clamp(14px, 2vw, 28px); font-weight: 600">
-<a href="index.html" style="color: #FFFFFF; padding: 13px 0 10px; text-decoration: none; border-bottom: 3px solid transparent">Projects</a>
-<a href="experience.html" style="color: #FFFFFF; padding: 13px 0 10px; text-decoration: none; border-bottom: 3px solid transparent">Experience</a>
-<a href="about.html" aria-current="page" style="color: #FFFFFF; padding: 13px 0 10px; text-decoration: none; border-bottom: 3px solid #9BD8C0">About</a>
-<a href="contact.html" style="color: #FFFFFF; padding: 13px 0 10px; text-decoration: none; border-bottom: 3px solid transparent">Contact</a>
+<div class="bar" style="background: #0A3A54; padding: 8px 32px; box-sizing: border-box">
+<div style="max-width: 1248px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 32px">
+<a href="index.html" style="color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 20px; padding: 8px 0">Georgii Evseev</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; font-weight: 600">
+<a href="index.html" style="color: #FFFFFF; padding: 12px 0 8px; text-decoration: none; border-bottom: 4px solid transparent">Projects</a>
+<a href="experience.html" style="color: #FFFFFF; padding: 12px 0 8px; text-decoration: none; border-bottom: 4px solid transparent">Experience</a>
+<a href="about.html" aria-current="page" style="color: #FFFFFF; padding: 12px 0 8px; text-decoration: none; border-bottom: 4px solid #9BD8C0">About</a>
+<a href="contact.html" style="color: #FFFFFF; padding: 12px 0 8px; text-decoration: none; border-bottom: 4px solid transparent">Contact</a>
 </nav>
 </div>
 </div>
-<div style="background: #EAF4F8; padding: 48px 32px 56px; box-sizing: border-box">
-<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="background: #EAF4F8; padding: 48px 32px 48px; box-sizing: border-box">
+<div style="max-width: 1248px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
 <div style="display: flex; flex-direction: column; gap: 16px; min-width: 0">
 <h1 style="margin: 0; font-family: 'Albert Sans', 'Segoe UI', sans-serif; font-size: clamp(32px, 3.2vw, 44px); line-height: 1.12; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance">I like fixing problems with good design</h1>
-<p style="margin: 0; font-size: 20px; max-width: 36em">I'm Georgii, an electromechanical technologist from the Toronto area. I work mostly on the mechanical side: CAD, 3D printing and machine design.</p>
+<p style="margin: 0; font-size: 20px; max-width: 768px">I'm Georgii, an electromechanical technologist from the Toronto area. I work mostly on the mechanical side: CAD, 3D printing and machine design.</p>
 </div>
 </div>
 </div>
 </header>
 
 <main>
-<section style="padding: 72px 32px; box-sizing: border-box">
-<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 12px; min-width: 0">
+<section style="padding: 64px 32px; box-sizing: border-box">
+<div style="max-width: 1248px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0">
 <h2 style="margin: 0; font-family: 'Albert Sans', 'Segoe UI', sans-serif; font-size: 28px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">My mission</h2>
 <p style="margin: 0">Turn a problem into a design that is simple to build and easy to use.</p>
 </div>
 </div>
 </section>
 
-<section style="background: #E7F3EE; padding: 72px 32px; box-sizing: border-box">
-<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+<section style="background: #E7F3EE; padding: 64px 32px; box-sizing: border-box">
+<div style="max-width: 1248px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
 <h2 style="margin: 0; font-family: 'Albert Sans', 'Segoe UI', sans-serif; font-size: 28px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">My goals</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px 40px">
-<div><h3 style="margin: 0; font-family: 'Albert Sans', 'Segoe UI', sans-serif; font-size: 18px; line-height: 1.4; font-weight: 700">Design work</h3><p style="margin: 4px 0 0">Join a team as a mechanical designer working on machines, robots or drones.</p></div>
-<div><h3 style="margin: 0; font-family: 'Albert Sans', 'Segoe UI', sans-serif; font-size: 18px; line-height: 1.4; font-weight: 700">Degree</h3><p style="margin: 4px 0 0">Finish my BTech in Manufacturing Engineering Technology at McMaster. It starts in May 2027.</p></div>
-<div><h3 style="margin: 0; font-family: 'Albert Sans', 'Segoe UI', sans-serif; font-size: 18px; line-height: 1.4; font-weight: 700">CET</h3><p style="margin: 4px 0 0">Become a Certified Engineering Technologist. I passed the PPE exam and still need the two years of experience.</p></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(256px, 100%), 1fr)); gap: 24px 32px">
+<div><h3 style="margin: 0 0 4px; font-family: 'Albert Sans', 'Segoe UI', sans-serif; font-size: 18px; line-height: 1.4; font-weight: 700">Design work</h3><p style="margin: 0">Join a team as a mechanical designer working on machines, robots or drones.</p></div>
+<div><h3 style="margin: 0 0 4px; font-family: 'Albert Sans', 'Segoe UI', sans-serif; font-size: 18px; line-height: 1.4; font-weight: 700">Degree</h3><p style="margin: 0">Finish my BTech in Manufacturing Engineering Technology at McMaster. It starts in May 2027.</p></div>
+<div><h3 style="margin: 0 0 4px; font-family: 'Albert Sans', 'Segoe UI', sans-serif; font-size: 18px; line-height: 1.4; font-weight: 700">CET</h3><p style="margin: 0">Become a Certified Engineering Technologist. I passed the PPE exam and still need the two years of experience.</p></div>
 </div>
 </div>
 </section>
 
-<section style="padding: 72px 32px; box-sizing: border-box">
-<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+<section style="padding: 64px 32px; box-sizing: border-box">
+<div style="max-width: 1248px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
 <h2 style="margin: 0; font-family: 'Albert Sans', 'Segoe UI', sans-serif; font-size: 28px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">Experience I got</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 28px 24px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(256px, 100%), 1fr)); gap: 24px">
 <figure style="margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0"><img src="img/training-station.webp" alt="CAD render of the training station" style="width: 100%; height: auto; display: block; border-radius: 12px; aspect-ratio: 4 / 3; object-fit: cover; background: #FFFFFF; border: 1px solid #C9DEE8; box-sizing: border-box" width="1268" height="681" loading="lazy"><figcaption>Taking a design from an idea to a full drawing set</figcaption></figure>
 <figure style="margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0"><img src="img/mixing-unit.webp" alt="CAD render of the powder mixing unit" style="width: 100%; height: auto; display: block; border-radius: 12px; aspect-ratio: 4 / 3; object-fit: cover; background: #FFFFFF; border: 1px solid #C9DEE8; box-sizing: border-box" width="1160" height="882" loading="lazy"><figcaption>Working with a manufacturer until the machine is installed</figcaption></figure>
 <figure style="margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0"><img src="img/rod-scan.webp" alt="Blue scan of a connecting rod" style="width: 100%; height: auto; display: block; border-radius: 12px; aspect-ratio: 4 / 3; object-fit: cover; background: #FFFFFF; border: 1px solid #C9DEE8; box-sizing: border-box" width="1050" height="595" loading="lazy"><figcaption>Turning real parts and scans into CAD</figcaption></figure>
 <figure style="margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0"><img src="img/phone-holder-colour-map.webp" alt="Colour map of a scanned part" style="width: 100%; height: auto; display: block; border-radius: 12px; aspect-ratio: 4 / 3; object-fit: contain; background: #FFFFFF; border: 1px solid #C9DEE8; box-sizing: border-box" width="1042" height="1100" loading="lazy"><figcaption>Printing a part and checking it against the CAD model</figcaption></figure>
 </div>
-<p style="margin: 0"><a href="experience.html" style="font-weight: 700; display: inline-block; padding: 10px 0">See all my experience and skills</a></p>
+<p style="margin: 0"><a href="experience.html" style="font-weight: 700; display: inline-block; padding: 8px 0">See all my experience and skills</a></p>
 </div>
 </section>
 </main>
 
-<footer style="background: #0A3A54; color: #FFFFFF; padding: 40px 32px; box-sizing: border-box">
-<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 40px">
+<footer style="background: #0A3A54; color: #FFFFFF; padding: 48px 32px; box-sizing: border-box">
+<div style="max-width: 1248px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 32px">
 <span style="font-family: 'Albert Sans', 'Segoe UI', sans-serif; font-size: 22px; line-height: 1.2; font-weight: 700">Have a part or machine to design?</span>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; font-weight: 600">
-<a href="mailto:ggevseew@gmail.com" style="color: #FFFFFF; text-decoration: underline; text-underline-offset: 4px; padding: 10px 0; overflow-wrap: anywhere">ggevseew@gmail.com</a>
-<a href="tel:+14374365037" style="color: #FFFFFF; text-decoration: underline; text-underline-offset: 4px; padding: 10px 0; overflow-wrap: anywhere">+1 437 436 5037</a>
-<a href="contact.html" style="background: #FFFFFF; color: #0A3A54; text-decoration: none; font-weight: 700; padding: 13px 24px; border-radius: 8px">Contact me <span aria-hidden="true">📞</span></a>
+<a href="mailto:ggevseew@gmail.com" style="color: #FFFFFF; text-decoration: underline; text-underline-offset: 4px; padding: 8px 0; overflow-wrap: anywhere">ggevseew@gmail.com</a>
+<a href="tel:+14374365037" style="color: #FFFFFF; text-decoration: underline; text-underline-offset: 4px; padding: 8px 0; overflow-wrap: anywhere">+1 437 436 5037</a>
+<a href="contact.html" style="background: #FFFFFF; color: #0A3A54; text-decoration: none; font-weight: 700; padding: 12px 24px; border-radius: 8px">Contact me <span aria-hidden="true">📞</span></a>
 </div>
 </div>
 </footer>
